@@ -1,0 +1,21 @@
+{
+  "name": "context-shield",
+  "version": "1.0.0",
+  "description": "Combined Token-Guard and Secret-Gate for Claude Code: blocks .env/credential reads & hardcoded secret commits, prevents reading bloated lockfiles/bundles, and breaks repetitive tool-failure loops.",
+  "author": {
+    "name": "firekishu2",
+    "url": "https://github.com/firekishu2"
+  },
+  "repository": "https://github.com/firekishu2/context-shield",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "security",
+    "secrets",
+    "token-guard",
+    "hooks",
+    "context-management"
+  ],
+  "hooks": "./hooks/hooks.json",
+  "skills": "./skills/"
+}

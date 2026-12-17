@@ -1,0 +1,17 @@
+{
+  "name": "context-shield",
+  "owner": {
+    "name": "firekishu2"
+  },
+  "metadata": {
+    "description": "Context-Shield plugin marketplace (Token-Guard + Secret-Gate for Claude Code)"
+  },
+  "plugins": [
+    {
+      "name": "context-shield",
+      "source": "./",
+      "description": "Prevents secret leaks, blocks bloated lockfile/bundle reads, and breaks repetitive tool-failure loops in Claude Code.",
+      "version": "1.0.0"
+    }
+  ]
+}
